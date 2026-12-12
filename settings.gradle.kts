@@ -11,5 +11,11 @@ plugins {
 }
 
 rootProject.name = "Gbz80Compiler"
+
 include("libGbz80Compiler")
-includeBuild("../GbcFramework")
+
+val gbcFrameworkDir = settingsDir.parentFile.resolve("GbcFramework")
+
+if (gbcFrameworkDir.isDirectory) {
+    includeBuild(gbcFrameworkDir)
+}
