@@ -1,6 +1,5 @@
 package redactedrice.gbc.gbz80compiler.instructions;
 
-
 import java.io.IOException;
 import java.util.Map;
 

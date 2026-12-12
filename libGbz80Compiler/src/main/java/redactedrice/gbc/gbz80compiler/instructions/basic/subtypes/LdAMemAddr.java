@@ -1,11 +1,10 @@
 package redactedrice.gbc.gbz80compiler.instructions.basic.subtypes;
 
-
 import java.io.IOException;
 
-import redactedrice.gbc.gbz80compiler.instructions.basic.Ld;
 import redactedrice.gbc.framework.QueuedWriter;
 import redactedrice.gbc.framework.utils.ByteUtils;
+import redactedrice.gbc.gbz80compiler.instructions.basic.Ld;
 
 public class LdAMemAddr extends Ld {
     public static final int SIZE = 3;

@@ -1,6 +1,5 @@
 package redactedrice.gbc.gbz80compiler.instructions;
 
-
 import java.util.Map;
 
 import redactedrice.gbc.framework.SegmentNamingUtils;

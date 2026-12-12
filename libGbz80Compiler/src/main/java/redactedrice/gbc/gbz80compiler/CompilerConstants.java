@@ -1,6 +1,5 @@
 package redactedrice.gbc.gbz80compiler;
 
-
 import redactedrice.gbc.framework.utils.ByteUtils;
 
 public class CompilerConstants {
@@ -12,14 +11,14 @@ public class CompilerConstants {
 
     public enum Register {
         // @formatter:off
-        B                  (0x0), 
-        C                  (0x1), 
-        D                  (0x2), 
-        E                  (0x3), 
-        H                  (0x4), 
-        L                  (0x5), 
+        B                  (0x0),
+        C                  (0x1),
+        D                  (0x2),
+        E                  (0x3),
+        H                  (0x4),
+        L                  (0x5),
         BRACKET_HL_BRACKET (0x6),
-        A                  (0x7), 
+        A                  (0x7),
         NONE               (0xFF);
         // @formatter:on
 
@@ -44,8 +43,8 @@ public class CompilerConstants {
         // @formatter:off
         BC   (0x0),
         DE   (0x1),
-        HL   (0x2), 
-        SP   (0x3), 
+        HL   (0x2),
+        SP   (0x3),
         NONE (0xFF);
         // @formatter:on
 
@@ -70,8 +69,8 @@ public class CompilerConstants {
         // @formatter:off
         BC   (0x0),
         DE   (0x1),
-        HL   (0x2), 
-        AF   (0x3), 
+        HL   (0x2),
+        AF   (0x3),
         NONE (0xFF);
         // @formatter:on
 
@@ -94,10 +93,10 @@ public class CompilerConstants {
 
     public enum InstructionConditions {
         // @formatter:off
-        NZ   (0x0), 
-        Z    (0x1), 
-        NC   (0x2), 
-        C    (0x3), 
+        NZ   (0x0),
+        Z    (0x1),
+        NC   (0x2),
+        C    (0x3),
         NONE (0xFF);
         // @formatter:on
 
@@ -123,16 +122,16 @@ public class CompilerConstants {
 
         public static InstructionConditions negate(InstructionConditions toNegate) {
             switch (toNegate) {
-            case Z:
-                return NZ;
-            case NZ:
-                return Z;
-            case C:
-                return NC;
-            case NC:
-                return C;
-            default:
-                return NONE;
+                case Z :
+                    return NZ;
+                case NZ :
+                    return Z;
+                case C :
+                    return NC;
+                case NC :
+                    return C;
+                default :
+                    return NONE;
             }
         }
     }

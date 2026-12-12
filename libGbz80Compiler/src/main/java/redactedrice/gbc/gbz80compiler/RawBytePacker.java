@@ -1,6 +1,5 @@
 package redactedrice.gbc.gbz80compiler;
 
-
 import java.util.LinkedList;
 import java.util.List;
 

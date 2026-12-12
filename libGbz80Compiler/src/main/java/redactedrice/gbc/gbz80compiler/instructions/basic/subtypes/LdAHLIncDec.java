@@ -1,10 +1,9 @@
 package redactedrice.gbc.gbz80compiler.instructions.basic.subtypes;
 
-
 import java.io.IOException;
 
-import redactedrice.gbc.gbz80compiler.instructions.basic.Ld;
 import redactedrice.gbc.framework.QueuedWriter;
+import redactedrice.gbc.gbz80compiler.instructions.basic.Ld;
 
 public class LdAHLIncDec extends Ld {
     boolean loadToA;

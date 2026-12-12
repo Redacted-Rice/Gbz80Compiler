@@ -1,13 +1,11 @@
 package redactedrice.gbc.gbz80compiler.instructions.basic;
 
-
-import redactedrice.gbc.gbz80compiler.CompilerUtils;
-
 import java.io.IOException;
 import java.util.Arrays;
 
 import redactedrice.gbc.framework.QueuedWriter;
 import redactedrice.gbc.gbz80compiler.CompilerConstants.Register;
+import redactedrice.gbc.gbz80compiler.CompilerUtils;
 import redactedrice.gbc.gbz80compiler.instructions.BasicInstruction;
 
 public class Ldh extends BasicInstruction {

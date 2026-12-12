@@ -1,10 +1,9 @@
 package redactedrice.gbc.gbz80compiler.instructions.basic;
 
-
 import java.util.Arrays;
 
-import redactedrice.gbc.gbz80compiler.CompilerUtils;
 import redactedrice.gbc.gbz80compiler.CompilerConstants.Register;
+import redactedrice.gbc.gbz80compiler.CompilerUtils;
 import redactedrice.gbc.gbz80compiler.instructions.BasicInstruction;
 import redactedrice.gbc.gbz80compiler.instructions.basic.subtypes.LdAHLIncDec;
 import redactedrice.gbc.gbz80compiler.instructions.basic.subtypes.LdAMemAddr;

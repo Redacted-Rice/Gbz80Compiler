@@ -1,6 +1,5 @@
 package redactedrice.gbc.gbz80compiler.instructions.basic;
 
-
 import java.io.IOException;
 import java.util.Collections;
 import java.util.LinkedList;
@@ -34,8 +33,7 @@ public class RawBytes extends BasicInstruction {
     public static RawBytes create(String[] args) {
         List<byte[]> asBytes = new LinkedList<>();
         for (String arg : args) {
-            asBytes.add(CompilerUtils
-                    .extractBytesFromStrippedHexString(CompilerUtils.extractHexValString(arg)));
+            asBytes.add(CompilerUtils.extractBytesFromStrippedHexString(CompilerUtils.extractHexValString(arg)));
         }
         return new RawBytes(asBytes);
     }

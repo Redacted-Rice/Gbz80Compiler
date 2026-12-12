@@ -1,10 +1,9 @@
 package redactedrice.gbc.gbz80compiler.instructions.basic.subtypes;
 
-
 import java.io.IOException;
 
-import redactedrice.gbc.gbz80compiler.instructions.basic.Sub;
 import redactedrice.gbc.framework.QueuedWriter;
+import redactedrice.gbc.gbz80compiler.instructions.basic.Sub;
 
 public class SubByte extends Sub {
     public static final int SIZE = 2;

@@ -1,15 +1,14 @@
 package redactedrice.gbc.gbz80compiler.instructions.addressref;
 
-
 import java.io.IOException;
 
-import redactedrice.gbc.gbz80compiler.instructions.AddressRefInstruction;
 import redactedrice.gbc.framework.QueuedWriter;
 import redactedrice.gbc.framework.SegmentNamingUtils;
 import redactedrice.gbc.framework.addressing.AssignedAddresses;
 import redactedrice.gbc.framework.addressing.BankAddress;
 import redactedrice.gbc.framework.utils.ByteUtils;
 import redactedrice.gbc.framework.utils.RomUtils;
+import redactedrice.gbc.gbz80compiler.instructions.AddressRefInstruction;
 
 public class BlockGlobalAddress extends AddressRefInstruction {
     public static final int SIZE = 3;
@@ -49,7 +48,6 @@ public class BlockGlobalAddress extends AddressRefInstruction {
 
     public static void write(QueuedWriter writer, BankAddress toWrite, int offset)
             throws IOException {
-        writer.append(ByteUtils
-                .toLittleEndianBytes(RomUtils.convertToGlobalAddress(toWrite) - offset, SIZE));
+        writer.append(ByteUtils.toLittleEndianBytes(RomUtils.convertToGlobalAddress(toWrite) - offset, SIZE));
     }
 }

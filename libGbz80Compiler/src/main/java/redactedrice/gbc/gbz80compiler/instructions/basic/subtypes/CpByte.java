@@ -1,10 +1,9 @@
 package redactedrice.gbc.gbz80compiler.instructions.basic.subtypes;
 
-
 import java.io.IOException;
 
-import redactedrice.gbc.gbz80compiler.instructions.basic.Cp;
 import redactedrice.gbc.framework.QueuedWriter;
+import redactedrice.gbc.gbz80compiler.instructions.basic.Cp;
 
 public class CpByte extends Cp {
     public static final int SIZE = 2;

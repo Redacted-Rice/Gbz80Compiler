@@ -1,15 +1,15 @@
 package redactedrice.gbc.gbz80compiler;
 
-
 import java.util.Arrays;
 import java.util.regex.Pattern;
 
-import redactedrice.gbc.gbz80compiler.CompilerConstants.*;
 import redactedrice.gbc.framework.SegmentNamingUtils;
 import redactedrice.gbc.framework.utils.ByteUtils;
+import redactedrice.gbc.gbz80compiler.CompilerConstants.*;
 
 public final class CompilerUtils {
-    private CompilerUtils() {}
+    private CompilerUtils() {
+    }
 
     static final String SEGMENT_ENDLINE = ":";
     static final String STRING_QUOTE = "\n";

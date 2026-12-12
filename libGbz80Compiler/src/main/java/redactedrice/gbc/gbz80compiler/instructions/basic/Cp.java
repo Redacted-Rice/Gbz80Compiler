@@ -1,6 +1,5 @@
 package redactedrice.gbc.gbz80compiler.instructions.basic;
 
-
 import java.util.Arrays;
 
 import redactedrice.gbc.gbz80compiler.CompilerUtils;
