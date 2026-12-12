@@ -1,17 +1,16 @@
 package redactedrice.gbc.gbz80compiler;
 
-
 import java.io.IOException;
 import java.util.LinkedList;
 import java.util.List;
 import java.util.Map;
 
-import redactedrice.gbc.gbz80compiler.instructions.Instruction;
 import redactedrice.gbc.framework.QueuedWriter;
 import redactedrice.gbc.framework.RomConstants;
 import redactedrice.gbc.framework.addressing.AssignedAddresses;
 import redactedrice.gbc.framework.addressing.BankAddress;
 import redactedrice.gbc.framework.addressing.BankAddress.BankAddressLimitType;
+import redactedrice.gbc.gbz80compiler.instructions.Instruction;
 
 public class Segment {
     List<Instruction> data;

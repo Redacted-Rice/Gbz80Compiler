@@ -1,12 +1,11 @@
 package redactedrice.gbc.gbz80compiler.instructions.basic;
 
-
 import java.io.IOException;
 import java.util.Arrays;
 
 import redactedrice.gbc.framework.QueuedWriter;
-import redactedrice.gbc.gbz80compiler.CompilerUtils;
 import redactedrice.gbc.gbz80compiler.CompilerConstants.PushPopRegisterPair;
+import redactedrice.gbc.gbz80compiler.CompilerUtils;
 import redactedrice.gbc.gbz80compiler.instructions.BasicInstruction;
 
 public class Pop extends BasicInstruction {

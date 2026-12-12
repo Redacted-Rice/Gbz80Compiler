@@ -1,13 +1,12 @@
 package redactedrice.gbc.gbz80compiler.instructions.addressref;
 
-
 import java.io.IOException;
 import java.util.Arrays;
 
 import redactedrice.gbc.framework.QueuedWriter;
 import redactedrice.gbc.framework.SegmentNamingUtils;
-import redactedrice.gbc.gbz80compiler.CompilerUtils;
 import redactedrice.gbc.gbz80compiler.CompilerConstants.InstructionConditions;
+import redactedrice.gbc.gbz80compiler.CompilerUtils;
 import redactedrice.gbc.gbz80compiler.instructions.basic.Nop;
 
 public class Jr extends JumpCommon {

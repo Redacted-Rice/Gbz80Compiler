@@ -1,6 +1,5 @@
 package redactedrice.gbc.gbz80compiler;
 
-
 import java.io.IOException;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
@@ -9,21 +8,19 @@ import java.util.LinkedList;
 import java.util.List;
 import java.util.Map;
 import java.util.Map.Entry;
-
-import redactedrice.gbc.gbz80compiler.instructions.Instruction;
-import redactedrice.gbc.gbz80compiler.instructions.basic.Nop;
-import redactedrice.gbc.framework.QueuedWriter;
-
 import java.util.Set;
 
-import redactedrice.gbc.framework.SegmentedByteBlock;
+import redactedrice.gbc.framework.QueuedWriter;
 import redactedrice.gbc.framework.RomConstants;
 import redactedrice.gbc.framework.SegmentNamingUtils;
+import redactedrice.gbc.framework.SegmentedByteBlock;
 import redactedrice.gbc.framework.addressing.AddressRange;
 import redactedrice.gbc.framework.addressing.AssignedAddresses;
 import redactedrice.gbc.framework.addressing.BankAddress;
 import redactedrice.gbc.framework.addressing.BankAddress.BankAddressLimitType;
 import redactedrice.gbc.framework.utils.RomUtils;
+import redactedrice.gbc.gbz80compiler.instructions.Instruction;
+import redactedrice.gbc.gbz80compiler.instructions.basic.Nop;
 
 public class CodeBlock implements SegmentedByteBlock {
     private String id;
@@ -132,17 +129,17 @@ public class CodeBlock implements SegmentedByteBlock {
         if (assignedAddresses != null) {
             blockAddress = assignedAddresses.getTry(getId());
         }
-        return blockAddress.newAtStartOfBank()
-                .getDifference(getSegmentsRelativeAddresses(blockAddress, assignedAddresses, null)); // null
-                                                                                                     // =
-                                                                                                     // don't
-                                                                                                     // care
-                                                                                                     // about
-                                                                                                     // the
-                                                                                                     // relative
-                                                                                                     // address
-                                                                                                     // of
-                                                                                                     // segments
+        return blockAddress.newAtStartOfBank().getDifference(
+                getSegmentsRelativeAddresses(blockAddress, assignedAddresses, null)); // null
+                                                                                      // =
+                                                                                      // don't
+                                                                                      // care
+                                                                                      // about
+                                                                                      // the
+                                                                                      // relative
+                                                                                      // address
+                                                                                      // of
+                                                                                      // segments
     }
 
     @Override
@@ -234,8 +231,7 @@ public class CodeBlock implements SegmentedByteBlock {
             AssignedAddresses startingPoint) {
         BankAddress baseAllocAddr = BankAddress.UNASSIGNED;
         if (assignedAddresses != null) {
-            baseAllocAddr = assignedAddresses
-                    .getTry(orderedSegmentsToUse.entrySet().iterator().next().getKey());
+            baseAllocAddr = assignedAddresses.getTry(orderedSegmentsToUse.entrySet().iterator().next().getKey());
         }
 
         if (assignedAddresses != null && baseAllocAddr.isFullAddress()) {

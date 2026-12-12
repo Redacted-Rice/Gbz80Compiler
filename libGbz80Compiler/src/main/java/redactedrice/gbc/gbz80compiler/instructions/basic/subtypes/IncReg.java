@@ -1,6 +1,5 @@
 package redactedrice.gbc.gbz80compiler.instructions.basic.subtypes;
 
-
 import java.io.IOException;
 
 import redactedrice.gbc.framework.QueuedWriter;

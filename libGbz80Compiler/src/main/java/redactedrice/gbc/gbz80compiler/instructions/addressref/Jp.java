@@ -1,11 +1,10 @@
 package redactedrice.gbc.gbz80compiler.instructions.addressref;
 
-
 import java.util.Arrays;
 
-import redactedrice.gbc.gbz80compiler.CompilerUtils;
-import redactedrice.gbc.gbz80compiler.CompilerConstants.InstructionConditions;
 import redactedrice.gbc.framework.SegmentNamingUtils;
+import redactedrice.gbc.gbz80compiler.CompilerConstants.InstructionConditions;
+import redactedrice.gbc.gbz80compiler.CompilerUtils;
 
 public class Jp extends JumpCommon {
     public Jp(String labelToGoTo) {

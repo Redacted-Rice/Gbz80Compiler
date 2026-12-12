@@ -1,6 +1,5 @@
 package redactedrice.gbc.gbz80compiler;
 
-
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;

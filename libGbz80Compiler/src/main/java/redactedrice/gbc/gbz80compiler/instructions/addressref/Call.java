@@ -1,19 +1,18 @@
 package redactedrice.gbc.gbz80compiler.instructions.addressref;
 
-
 import java.io.IOException;
 import java.util.Arrays;
 
-import redactedrice.gbc.gbz80compiler.CompilerConstants.InstructionConditions;
-import redactedrice.gbc.gbz80compiler.instructions.Instruction;
-import redactedrice.gbc.gbz80compiler.instructions.AddressRefInstruction;
-import redactedrice.gbc.gbz80compiler.CompilerUtils;
 import redactedrice.gbc.framework.QueuedWriter;
 import redactedrice.gbc.framework.SegmentNamingUtils;
 import redactedrice.gbc.framework.addressing.AssignedAddresses;
 import redactedrice.gbc.framework.addressing.BankAddress;
 import redactedrice.gbc.framework.utils.ByteUtils;
 import redactedrice.gbc.framework.utils.RomUtils;
+import redactedrice.gbc.gbz80compiler.CompilerConstants.InstructionConditions;
+import redactedrice.gbc.gbz80compiler.CompilerUtils;
+import redactedrice.gbc.gbz80compiler.instructions.AddressRefInstruction;
+import redactedrice.gbc.gbz80compiler.instructions.Instruction;
 
 public class Call extends AddressRefInstruction {
     private InstructionConditions conditions;
